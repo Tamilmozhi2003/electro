@@ -1,0 +1,63 @@
+.offer-card{
+background:#2c2c2c;
+border-radius:10px;
+padding:30px;
+color:white;
+position:relative;
+overflow:hidden;
+}
+
+.offer-card img{
+width:180px;
+position:absolute;
+right:20px;
+bottom:10px;
+}
+
+.shop-btn{
+border:1px solid #f5a623;
+color:#f5a623;
+padding:6px 15px;
+background:transparent;
+}
+
+.shop-btn:hover{
+background:#f5a623;
+color:white;
+}
+/* Mobile view improvements */
+@media (max-width: 576px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+
+  footer h4,
+  footer h6 {
+    margin-bottom: 8px;
+  }
+
+  footer ul {
+    padding-left: 0;
+  }
+
+  footer ul li {
+    margin-bottom: 6px;
+  }
+
+  footer .d-flex {
+    justify-content: center;
+  }
+
+  footer .fs-5 {
+    font-size: 20px;
+    padding: 6px;
+  }
+
+  footer p {
+    margin-bottom: 6px;
+  }
+}
